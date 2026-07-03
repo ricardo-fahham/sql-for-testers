@@ -1107,3 +1107,4 @@ Parabéns por chegar ao final desta jornada de aprendizado! O domínio da lingua
 Com estas habilidades, você deixa de ser um testador que valida apenas telas e interfaces superficiais e passa a atuar como um engenheiro completo capaz de auditar dados, arquitetar massas complexas e garantir a qualidade do software em sua camada mais vital e profunda. Continue praticando os exercícios, explore novos cenários e aplique o SQL no seu dia a dia de testes! 🚀
 
 ## 45. Contribuição
+
